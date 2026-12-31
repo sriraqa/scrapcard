@@ -24,6 +24,14 @@ enum ScrapcardAssets {
         "sticker_flower",
         "sticker_star"
     ]
+
+    static let stampImage = "stamp"
+    static let stickerBoxImage = "sticker_box"
+
+    /// "sticker_heart" becomes "Heart"
+    static func displayName(for imageName: String) -> String {
+        (imageName.split(separator: "_").last.map(String.init) ?? imageName).capitalized
+    }
 }
 
 struct CharacterOrbitView: View {

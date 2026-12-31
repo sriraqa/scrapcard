@@ -20,6 +20,7 @@ struct ContentView: View {
                 .padding(.horizontal)
                 .padding(.bottom, 8)
         }
+        .ignoresSafeArea(.keyboard)
     }
 
     @ViewBuilder
